@@ -3,7 +3,6 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 import './Login.css'
-import Navbar from '../components/Navbar'
 
 function Login() {
   const { iniciarSesion, cerrarSesion } = useAuth()
@@ -38,7 +37,7 @@ function Login() {
 
   return (
   <>
-    <Navbar />
+
 
     <main className="login-container">
       <Link to="/" className="login-volver">

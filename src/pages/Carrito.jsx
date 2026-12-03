@@ -2,7 +2,6 @@
 import { Link } from 'react-router-dom'
 import { useCart } from '../context/CartContext'
 import '../App.css'
-import Navbar from '../components/Navbar'
 
 function Carrito() {
   const {
@@ -15,7 +14,7 @@ function Carrito() {
 
 return (
   <div className="cart-page">
-    <Navbar />
+
 
       <main className="cart-content">
         <span className="section-tag">TU SELECCIÓN</span>

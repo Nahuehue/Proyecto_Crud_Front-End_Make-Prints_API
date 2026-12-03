@@ -1,6 +1,7 @@
 
 import { Link } from 'react-router-dom'
 import { useCart } from '../context/CartContext'
+import logoMakePrints from '../assets/logo-makeprints.jpg'
 
 function Navbar() {
   const { cantidadTotal } = useCart()
@@ -8,8 +9,13 @@ function Navbar() {
   return (
     <header className="navbar">
       <Link to="/" className="logo">
+          <img
+        src={logoMakePrints}
+        alt="Logo Make Prints"
+        className="navbar-logo"
+        />
         MAKE<span>PRINTS.</span>
-      </Link>
+      </Link> 
 
     <nav>
         <Link to="/">Inicio</Link>
