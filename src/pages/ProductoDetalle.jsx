@@ -6,6 +6,8 @@ import { Link, useParams } from 'react-router-dom'
 import { useCart } from '../context/CartContext'
 import { getProductById } from '../services/productsService'
 
+import Navbar from '../components/Navbar'
+
 function adaptarProducto(producto) {
   let imagen = producto.image || producto.imagen || ''
 
@@ -57,20 +59,31 @@ function ProductoDetalle() {
     cargarProducto()
   }, [id])
 
-  if (loading) {
-    return <div className="detalle-mensaje">Cargando producto...</div>
-  }
+    if (loading) {
+        return (
+            <>
+                <Navbar />
+                <div className="detalle-mensaje">Cargando producto...</div>
+            </>
+        )
+    }
 
-  if (error) {
-    return (
-      <div className="detalle-mensaje">
-        <p>{error}</p>
-        <Link to="/">Volver a la tienda</Link>
-      </div>
+    if (error) {
+        return (
+            <>
+             <Navbar />
+             <div className="detalle-mensaje">
+                <p>{error}</p>
+                <Link to="/">Volver a la tienda</Link>
+             </div>
+        </>
     )
-  }
+    }
 
-  return (
+ return (
+  <>
+    <Navbar />
+
     <main className="detalle-container">
       <Link to="/" className="detalle-volver">
         ← Volver a la tienda
@@ -109,6 +122,7 @@ function ProductoDetalle() {
         </div>
       </section>
     </main>
+    </>
   )
 }
 

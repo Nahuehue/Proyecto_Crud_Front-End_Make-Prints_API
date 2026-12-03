@@ -2,6 +2,7 @@
 import { Link } from 'react-router-dom'
 import { useCart } from '../context/CartContext'
 import '../App.css'
+import Navbar from '../components/Navbar'
 
 function Carrito() {
   const {
@@ -12,17 +13,9 @@ function Carrito() {
     precioTotal,
   } = useCart()
 
-  return (
-    <div className="cart-page">
-      <header className="cart-header">
-        <Link to="/" className="logo">
-          MAKE<span>PRINTS.</span>
-        </Link>
-
-        <Link to="/" className="back-link">
-          ← Seguir comprando
-        </Link>
-      </header>
+return (
+  <div className="cart-page">
+    <Navbar />
 
       <main className="cart-content">
         <span className="section-tag">TU SELECCIÓN</span>

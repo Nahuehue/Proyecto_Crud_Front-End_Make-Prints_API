@@ -15,6 +15,8 @@ import Admin from './pages/Admin'
 import Login from './pages/Login'
 import ProtectedRoute from './components/ProtectedRoute'
 
+import Navbar from './components/Navbar'
+
 
 // Adapta los nombres de Firestore a los que usa nuestro carrito
 const adaptarProducto = (producto) => {
@@ -62,21 +64,7 @@ function Inicio() {
 
   return (
     <div className="app">
-      <header className="navbar">
-        <Link to="/" className="logo">
-          MAKE<span>PRINTS.</span>
-        </Link>
-
-        <nav>
-          <a href="#inicio">Inicio</a>
-          <a href="#productos">Productos</a>
-          <a href="#categorias">Categorías</a>
-        </nav>
-
-        <Link to="/carrito" className="cart-button">
-          🛒 Carrito ({cantidadTotal})
-        </Link>
-      </header>
+      <Navbar />
 
       <main>
         <section className="hero" id="inicio">
