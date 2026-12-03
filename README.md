@@ -84,3 +84,29 @@ https://makeprints.vercel.app/
 ## Autor
 
 Proyecto académico desarrollado como parte de la formación en desarrollo web.
+
+Screen Shoots de como se ve 
+
+Inicio 
+
+<img width="1879" height="772" alt="image" src="https://github.com/user-attachments/assets/ae03c301-eeff-44a0-bba0-6143ef628953" />
+
+<img width="1579" height="880" alt="image" src="https://github.com/user-attachments/assets/9b050bb5-79a8-430a-852d-9cab50916a78" />
+
+Detalle 
+<img width="1897" height="932" alt="image" src="https://github.com/user-attachments/assets/e16ba40b-5b4d-4e1d-868d-9bdb62b81f3b" />
+
+Carrito
+<img width="1897" height="924" alt="image" src="https://github.com/user-attachments/assets/037774fd-7959-420d-a0f7-8ec7eeca8c32" />
+
+Login
+<img width="1903" height="943" alt="image" src="https://github.com/user-attachments/assets/a3e59f14-c16b-4260-8ff5-742e1a83cef7" />
+
+Admin
+
+<img width="1899" height="938" alt="image" src="https://github.com/user-attachments/assets/6d8e179d-fec2-474c-8c5c-b38086aa49a6" />
+
+<img width="1900" height="933" alt="image" src="https://github.com/user-attachments/assets/1a8e4c4d-fbb2-4003-afdb-87933d9553a7" />
+
+
+
