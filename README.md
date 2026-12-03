@@ -1,16 +1,86 @@
-# React + Vite
+# MAKE PRINTS
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Tienda virtual de figuras, réplicas y accesorios impresos en 3D.**
 
-Currently, two official plugins are available:
+Make Prints es una aplicación web desarrollada con React y Firebase que permite visualizar productos, consultar sus detalles y administrarlos mediante un panel privado.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologías utilizadas
 
-## React Compiler
+- React
+- Vite
+- JavaScript
+- CSS
+- Firebase Authentication
+- Cloud Firestore
+- React Router
+- Context API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Funcionalidades
 
-## Expanding the Oxlint configuration
+### Tienda
+- Visualización del catálogo de productos.
+- Consulta del detalle individual de cada producto.
+- Carrito de compras.
+- Modificación de cantidades y eliminación de productos.
+- Persistencia del carrito mediante LocalStorage.
+- Actualización del catálogo en tiempo real.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Administración
+- Inicio de sesión de administrador.
+- Acceso protegido al panel administrativo.
+- Creación de productos.
+- Edición de productos existentes.
+- Eliminación de productos.
+- Gestión de productos mediante Firebase Firestore.
+
+## Estructura del proyecto
+
+```text
+src/
+├── assets/
+├── components/
+├── context/
+├── firebase/
+├── layouts/
+├── pages/
+├── services/
+├── App.jsx
+├── App.css
+└── main.jsx
+```
+
+## Instalación y ejecución
+
+1. Clonar el repositorio:
+
+```bash
+git clone https://github.com/Nahuehue/Proyecto_Crud_Front-End_Make-Prints_API.git
+```
+
+2. Ingresar a la carpeta:
+
+```bash
+cd Proyecto_Crud_Front-End_Make-Prints_API
+```
+
+3. Instalar dependencias:
+
+```bash
+npm install
+```
+
+4. Configurar las credenciales de Firebase según la configuración del proyecto.
+
+5. Ejecutar la aplicación:
+
+```bash
+npm run dev
+```
+
+## Demo
+
+https://makeprints.vercel.app/
+
+## Autor
+
+Proyecto académico desarrollado como parte de la formación en desarrollo web.
